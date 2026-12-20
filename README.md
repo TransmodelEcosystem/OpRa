@@ -63,8 +63,7 @@ The schema is systematically divided into small modular files. XML schema files 
 
 | Branch Name | Description                                             | Link                                            |
 | ----------- | ------------------------------------------------------- | ----------------------------------------------- |
-| `master`    | Current head of the project                            | [GitHub](https://github.com/TransmodelEcosystem/OpRa)    |
-| `next`      | Work for the next release                              | [GitHub](TBD) |
+| `main`      | Current head of the project                             | [GitHub](https://github.com/TransmodelEcosystem/OpRa)    |
 
 # Change Log
 ## Releases
